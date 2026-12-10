@@ -61,15 +61,14 @@
 ## <p align="center">INFORMATION</p>
 <p align="center"><b>FIXES RELEASE HAVE ONLY FILES WHAT WE FIXED, NOT A FULL PACKAGE!</b></p>
 <p align="center"><b>FOR THIS FIXES YOU NEED FULL PACKAGE RUSSIAN LOCALIZATION!</b></p>
-
 <p align="center"><b>ALL QUESTIONS AND ANSWERS IN STEAM COMMUNITY!</b></p>
 
 ## <p align="center">LICENSE & DISCLAIMER</p>
-<p align="center">**TRANSLATION & MODIFICATION FILES:**</p>
-<p align="center">Licensed under **CC BY-NC-SA 4.0** (Non-Commercial use only, attribution required).</p>
+<p align="center"><b>TRANSLATION & MODIFICATION FILES:</b></p>
+<p align="center">Licensed under <b>CC BY-NC-SA 4.0</b> (Non-Commercial use only, attribution required).</p>
 
-<p align="center">**FONT ("SACRED-2-REMASTER.ttf"):**</p>
-<p align="center">Modified for Cyrillic support and licensed separately under the **SIL Open Font License 1.1 (OFL)**.</p>
+<p align="center"><b>FONT ("SACRED-2-REMASTER.ttf"):</b></p>
+<p align="center">Modified for Cyrillic support and licensed separately under the <b>SIL Open Font License 1.1 (OFL)</b>.</p>
 
-<p align="center">**DISCLAIMER:**</p>
-<p align="center">All rights to **SACRED 2 REMASTER**, its trademarks, and original game assets belong to their respective owners (THQ Nordic / Ascaron). This is a non-commercial fan-made localization.</p>
+<p align="center"><b>DISCLAIMER:</b></p>
+<p align="center">All rights to <b>SACRED 2 REMASTER</b>, its trademarks, and original game assets belong to their respective owners (THQ Nordic / Ascaron). This is a non-commercial fan-made localization.</p>
