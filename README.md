@@ -53,7 +53,6 @@
 
 ## REPOSITORIES
 <b>OTHER MY REPOSITORIES:</b></p>
-- [SACRED-2-REMASTER](https://github.com/Borzunkov/SACRED-2-REMASTER)
 - [SACRED-2-REMASTER-HUD](https://github.com/Borzunkov/SACRED-2-REMASTER-HUD)
 
 ## COMMUNITY
@@ -64,3 +63,13 @@
 <p align="center"><b>FOR THIS FIXES YOU NEED FULL PACKAGE RUSSIAN LOCALIZATION!</b></p>
 
 <p align="center"><b>ALL QUESTIONS AND ANSWERS IN STEAM COMMUNITY!</b></p>
+
+## <p align="center">LICENSE & DISCLAIMER</p>
+<p align="center">**TRANSLATION & MODIFICATION FILES:**</p>
+<p align="center">Licensed under **CC BY-NC-SA 4.0** (Non-Commercial use only, attribution required).</p>
+
+<p align="center">**FONT ("SACRED-2-REMASTER.ttf"):**</p>
+<p align="center">Modified for Cyrillic support and licensed separately under the **SIL Open Font License 1.1 (OFL)**.</p>
+
+<p align="center">**DISCLAIMER:**</p>
+<p align="center">All rights to **SACRED 2 REMASTER**, its trademarks, and original game assets belong to their respective owners (THQ Nordic / Ascaron). This is a non-commercial fan-made localization.</p>
