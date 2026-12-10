@@ -1,11 +1,12 @@
 # <p align="center">RUSSIAN LOCALIZATION</p>
+<p align="center">
 ![Static Badge](https://img.shields.io/badge/fix-3.5b-brightgreen)
 ![Static Badge](https://img.shields.io/badge/build-0.1a-red?label=package)
 ![Static Badge](https://img.shields.io/badge/build-pause-orange?label=translated)
 ![Static Badge](https://img.shields.io/badge/build-support-brightgreen?label=pc)
 ![Static Badge](https://img.shields.io/badge/build-support-brightgreen?label=gamepad)
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg?logo=creativecommons)](https://creativecommons.org)
-
+</p>
 [![SACRED 2 REMASTER](https://github.com/Borzunkov/SACRED-2-REMASTER-HUD/blob/main/IMG/S2R.png)](https://steamcommunity.com/sharedfiles/filedetails/?id=3604275809)
 
 ## INSTALLATION
