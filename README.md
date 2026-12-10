@@ -2,10 +2,10 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/fix-3.5b-brightgreen" alt="fix 3.5b">
-  <img src="https://shields.io" alt="package 0.1a">
-  <img src="https://shields.io" alt="translated pause">
-  <img src="https://shields.io" alt="pc support">
-  <img src="https://shields.io" alt="gamepad support">
+  <img src="https://img.shields.io/badge/build-0.1a-red?label=package" alt="package 0.1a">
+  <img src="https://img.shields.io/badge/build-pause-orange?label=translated" alt="translated pause">
+  <img src="https://img.shields.io/badge/build-support-brightgreen?label=pc" alt="pc support">
+  <img src="https://img.shields.io/badge/build-support-brightgreen?label=gamepad" alt="gamepad support">
   <a href="https://creativecommons.org"><img src="https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg?logo=creativecommons" alt="License: CC BY-NC-SA 4.0"></a>
 </p>
 
